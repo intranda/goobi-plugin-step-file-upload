@@ -44,8 +44,8 @@
           </execution>
         </executions>
         <configuration>
-          <nodeVersion>v21.2.0</nodeVersion>
-          <npmVersion>10.2.3</npmVersion>
+          <nodeVersion>v24.23.0</nodeVersion>
+          <npmVersion>11.21.3</npmVersion>
           <workingDirectory>src/main/webapp/</workingDirectory>
           <installDirectory>target</installDirectory>
         </configuration>
